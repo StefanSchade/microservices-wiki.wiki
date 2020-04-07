@@ -1,0 +1,14 @@
+:sectnums:
+:sectlinks:
+
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+
+== Table of Contents
+
+
+
+https://subscription.packtpub.com/book/application_development/9781788293037/8/ch08lvl1sec52/building-microservices-from-a-monolith[link]
